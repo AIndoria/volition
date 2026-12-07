@@ -2,7 +2,7 @@
 >
 > Volition is actively developed. This public repository currently reflects the May 2026 Public Alpha 0.8 line. Development since then has continued primarily in my private Abiverse integration repository, where the runtime and Human interface have evolved substantially.
 >
-> For scale, private Abiverse has reached PR #379 while this public repository has reached PR #37 — roughly 340 PR numbers of development apart. That is only a rough indicator of activity, not a one-to-one list of changes that need to be ported.
+> For scale, private Abiverse has reached PR #379 while this public repository has reached PR #37 — roughly 340 PR numbers of development apart.
 >
 > I am currently consolidating that work and preparing a refreshed public tree. Until that refresh lands, treat this repository as an older public-alpha snapshot rather than a description of the current internal architecture. The core ideas remain representative, but parts of the runtime, memory model, Human-control and execution lifecycle, Dashboard, setup flow, and documentation are out of date.
 >
